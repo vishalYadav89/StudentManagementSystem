@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+      <input type="text" id="search" placeholder="Search by name or email">
+
+      <div class="buttons">
+        <button onclick="sortAZ()">A → Z</button>
+        <button onclick="sortZA()">Z → A</button>
+        <button onclick="sortMarks()">Marks</button>
+        <button onclick="filterPassing()">Passing</button>
+        <button onclick="sortClass()">Class</button>
+        <button onclick="sortGender()">Gender</button>
+      </div>
+    </div>
+
+    <!-- TABLE -->
+    <div class="table-card">
+      <table id="mainTable">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>Class</th>
+            <th>Marks</th>
+            <th>Passing</th>
+            <th>Email</th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+
+    <!-- GENDER TABLES -->
+    <div id="genderTables"></div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
